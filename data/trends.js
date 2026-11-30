@@ -1,7 +1,7 @@
 // Generated daily. Never insert API keys here.
 window.__MUSE_DATA__ = {
   "version": 2,
-  "updated_at": "2026-11-30T06:30:17.138352+00:00",
+  "updated_at": "2026-11-30T08:55:42.844771+00:00",
   "source_status": {
     "youtube": false,
     "instagram": false,
@@ -12,13 +12,6 @@ window.__MUSE_DATA__ = {
   },
   "trends": [],
   "leads": [
-    {
-      "title": "공중화장실",
-      "url": "https://trends.google.com/trending/rss?geo=KR",
-      "description": "뉴스·검색 키워드: 릴스 유행 여부는 미검증.",
-      "source": "google_trends",
-      "published_at": "2026-11-30T05:10:00+00:00"
-    },
     {
       "title": "K뷰티 다음 ‘K등산’이 뜬다! 이주의 유행템 5 - 캐릿 Careet",
       "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1INTBsOVRhTjFLdGxwalVWWVRjRUtmYkZJTE1YTlVXTW1BWDdRMndUUFhOZzN4cnkyTVYzZWdpS1o?oc=5",
