@@ -1,7 +1,7 @@
 // Generated daily. Never insert API keys here.
 window.__MUSE_DATA__ = {
   "version": 2,
-  "updated_at": "2026-12-01T19:00:09.624541+00:00",
+  "updated_at": "2026-12-01T21:08:17.760755+00:00",
   "source_status": {
     "youtube": false,
     "instagram": false,
